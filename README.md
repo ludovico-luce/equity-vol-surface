@@ -1,6 +1,6 @@
 # equity-vol-surface
 
-![CI](https://github.com/ludovico-finance/equity-vol-surface/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/ludovico-luce/equity-vol-surface/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -154,7 +154,7 @@ though sample size is modest.
 ## How to Run
 
 ```bash
-git clone https://github.com/ludovico-finance/equity-vol-surface
+git clone https://github.com/ludovico-luce/equity-vol-surface
 cd equity-vol-surface
 python -m venv venv
 source venv/bin/activate         # macOS/Linux (use venv/bin/activate.fish for fish shell)
